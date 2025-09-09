@@ -1,0 +1,3712 @@
+{
+  "products": [
+    {
+      "id": 10046112694560,
+      "title": "Black Leather Bag",
+      "body_html": "<p>Womens black leather bag, with ample space. Can be worn over the shoulder, or remove straps to carry in your hand.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:42-04:00",
+      "handle": "black-leather-bag",
+      "updated_at": "2025-09-09T13:22:45-04:00",
+      "published_at": "2025-09-09T13:22:42-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112694560",
+      "variants": [
+        {
+          "id": 50683679375648,
+          "product_id": 10046112694560,
+          "title": "Default Title",
+          "price": "30.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:42-04:00",
+          "updated_at": "2025-09-09T13:22:42-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084828960,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679375648",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558574368,
+          "product_id": 10046112694560,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876857632,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112694560,
+          "created_at": "2025-09-09T13:22:42-04:00",
+          "updated_at": "2025-09-09T13:22:44-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264362784",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/black-bag-over-the-shoulder_925x_be046c66-9efc-4eeb-98dd-c0e10687b0b7.jpg?v=1757438564",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876857632,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112694560,
+        "created_at": "2025-09-09T13:22:42-04:00",
+        "updated_at": "2025-09-09T13:22:44-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264362784",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/black-bag-over-the-shoulder_925x_be046c66-9efc-4eeb-98dd-c0e10687b0b7.jpg?v=1757438564",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112923936,
+      "title": "Blue Silk Tuxedo",
+      "body_html": "<p>Blue silk tuxedo with marbled aquatic pattern and dark lining. Sleeves are complete with rounded hem and black buttons.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:50-04:00",
+      "handle": "blue-silk-tuxedo",
+      "updated_at": "2025-09-09T13:22:53-04:00",
+      "published_at": "2025-09-09T13:22:50-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "men",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112923936",
+      "variants": [
+        {
+          "id": 50683679605024,
+          "product_id": 10046112923936,
+          "title": "Default Title",
+          "price": "70.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:50-04:00",
+          "updated_at": "2025-09-09T13:22:50-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707085058336,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679605024",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558803744,
+          "product_id": 10046112923936,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604877676832,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112923936,
+          "created_at": "2025-09-09T13:22:50-04:00",
+          "updated_at": "2025-09-09T13:22:52-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559265247520",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/man-adjusts-blue-tuxedo-bowtie_925x_ae8bedac-3831-4f3e-bdca-2023c78e9986.jpg?v=1757438572",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604877676832,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112923936,
+        "created_at": "2025-09-09T13:22:50-04:00",
+        "updated_at": "2025-09-09T13:22:52-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559265247520",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/man-adjusts-blue-tuxedo-bowtie_925x_ae8bedac-3831-4f3e-bdca-2023c78e9986.jpg?v=1757438572",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112825632,
+      "title": "Chequered Red Shirt",
+      "body_html": "<p>Classic mens plaid flannel shirt with long sleeves, in chequered style, with two chest pockets.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:47-04:00",
+      "handle": "chequered-red-shirt",
+      "updated_at": "2025-09-09T13:22:50-04:00",
+      "published_at": "2025-09-09T13:22:47-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "men",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112825632",
+      "variants": [
+        {
+          "id": 50683679506720,
+          "product_id": 10046112825632,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:47-04:00",
+          "updated_at": "2025-09-09T13:22:47-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084960032,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679506720",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558705440,
+          "product_id": 10046112825632,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604877283616,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112825632,
+          "created_at": "2025-09-09T13:22:47-04:00",
+          "updated_at": "2025-09-09T13:22:48-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264756000",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/red-plaid-shirt_925x_86f95d98-a898-463d-9d64-4148825c27d6.jpg?v=1757438569",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604877283616,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112825632,
+        "created_at": "2025-09-09T13:22:47-04:00",
+        "updated_at": "2025-09-09T13:22:48-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264756000",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/red-plaid-shirt_925x_86f95d98-a898-463d-9d64-4148825c27d6.jpg?v=1757438569",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112563488,
+      "title": "Classic Leather Jacket",
+      "body_html": "<p>Womans zipped leather jacket. Adjustable belt for a comfortable fit, complete with shoulder pads and front zip pocket.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:38-04:00",
+      "handle": "classic-leather-jacket",
+      "updated_at": "2025-09-09T13:22:40-04:00",
+      "published_at": "2025-09-09T13:22:38-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112563488",
+      "variants": [
+        {
+          "id": 50683679244576,
+          "product_id": 10046112563488,
+          "title": "Default Title",
+          "price": "80.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:38-04:00",
+          "updated_at": "2025-09-09T13:22:38-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084697888,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679244576",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558443296,
+          "product_id": 10046112563488,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876235040,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112563488,
+          "created_at": "2025-09-09T13:22:38-04:00",
+          "updated_at": "2025-09-09T13:22:39-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559263772960",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/leather-jacket-and-tea_925x_329b2130-6520-4eec-b2e6-72643ffb64e3.jpg?v=1757438560",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876235040,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112563488,
+        "created_at": "2025-09-09T13:22:38-04:00",
+        "updated_at": "2025-09-09T13:22:39-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559263772960",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/leather-jacket-and-tea_925x_329b2130-6520-4eec-b2e6-72643ffb64e3.jpg?v=1757438560",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112432416,
+      "title": "Classic Varsity Top",
+      "body_html": "<p>Womens casual varsity top, This grey and black buttoned top is a sport-inspired piece complete with an embroidered letter.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:33-04:00",
+      "handle": "classic-varsity-top",
+      "updated_at": "2025-09-09T13:22:36-04:00",
+      "published_at": "2025-09-09T13:22:33-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112432416",
+      "variants": [
+        {
+          "id": 50683679047968,
+          "product_id": 10046112432416,
+          "title": "Small",
+          "price": "60.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Small",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:33-04:00",
+          "updated_at": "2025-09-09T13:22:33-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084501280,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679047968",
+          "image_id": null
+        },
+        {
+          "id": 50683679080736,
+          "product_id": 10046112432416,
+          "title": "Medium",
+          "price": "60.00",
+          "position": 2,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Medium",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:33-04:00",
+          "updated_at": "2025-09-09T13:22:33-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084534048,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679080736",
+          "image_id": null
+        },
+        {
+          "id": 50683679113504,
+          "product_id": 10046112432416,
+          "title": "Large",
+          "price": "60.00",
+          "position": 3,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Large",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:33-04:00",
+          "updated_at": "2025-09-09T13:22:33-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084566816,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679113504",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558312224,
+          "product_id": 10046112432416,
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604875677984,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112432416,
+          "created_at": "2025-09-09T13:22:33-04:00",
+          "updated_at": "2025-09-09T13:22:35-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559263248672",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/casual-fashion-woman_925x_0aa7c06b-743b-440c-aa3c-1214802266ff.jpg?v=1757438555",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604875677984,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112432416,
+        "created_at": "2025-09-09T13:22:33-04:00",
+        "updated_at": "2025-09-09T13:22:35-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559263248672",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/casual-fashion-woman_925x_0aa7c06b-743b-440c-aa3c-1214802266ff.jpg?v=1757438555",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112596256,
+      "title": "Dark Denim Top",
+      "body_html": "<p>Classic dark denim top with chest pockets, long sleeves with buttoned cuffs, and a ripped hem effect.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:39-04:00",
+      "handle": "dark-denim-top",
+      "updated_at": "2025-09-09T13:22:41-04:00",
+      "published_at": "2025-09-09T13:22:39-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112596256",
+      "variants": [
+        {
+          "id": 50683679277344,
+          "product_id": 10046112596256,
+          "title": "Default Title",
+          "price": "60.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:39-04:00",
+          "updated_at": "2025-09-09T13:22:39-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084730656,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679277344",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558476064,
+          "product_id": 10046112596256,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876464416,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112596256,
+          "created_at": "2025-09-09T13:22:39-04:00",
+          "updated_at": "2025-09-09T13:22:40-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264002336",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/young-female-models-denim_925x_92546fd5-0a77-4a9b-957f-f99fe0356787.jpg?v=1757438561",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876464416,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112596256,
+        "created_at": "2025-09-09T13:22:39-04:00",
+        "updated_at": "2025-09-09T13:22:40-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264002336",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/young-female-models-denim_925x_92546fd5-0a77-4a9b-957f-f99fe0356787.jpg?v=1757438561",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112497952,
+      "title": "Floral White Top",
+      "body_html": "<p>Stylish sleeveless white top with a floral pattern.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:35-04:00",
+      "handle": "floral-white-top",
+      "updated_at": "2025-09-09T13:22:38-04:00",
+      "published_at": "2025-09-09T13:22:35-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112497952",
+      "variants": [
+        {
+          "id": 50683679179040,
+          "product_id": 10046112497952,
+          "title": "Default Title",
+          "price": "75.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:35-04:00",
+          "updated_at": "2025-09-09T13:22:35-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084632352,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679179040",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558377760,
+          "product_id": 10046112497952,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876136736,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112497952,
+          "created_at": "2025-09-09T13:22:35-04:00",
+          "updated_at": "2025-09-09T13:22:37-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559263674656",
+          "width": 1850,
+          "height": 1233,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/city-woman-fashion_925x_2x_0cac6f70-d041-42b7-89fd-9327e5e8cae3.jpg?v=1757438558",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876136736,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112497952,
+        "created_at": "2025-09-09T13:22:35-04:00",
+        "updated_at": "2025-09-09T13:22:37-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559263674656",
+        "width": 1850,
+        "height": 1233,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/city-woman-fashion_925x_2x_0cac6f70-d041-42b7-89fd-9327e5e8cae3.jpg?v=1757438558",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684632352,
+      "title": "Gift Card",
+      "body_html": "This is a gift card for the store",
+      "vendor": "Snowboard Vendor",
+      "product_type": "giftcard",
+      "created_at": "2025-09-08T10:07:58-04:00",
+      "handle": "gift-card",
+      "updated_at": "2025-09-09T06:57:14-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684632352",
+      "variants": [
+        {
+          "id": 50679020421408,
+          "product_id": 10044684632352,
+          "title": "$10",
+          "price": "10.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "$10",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-09T13:05:50-04:00",
+          "taxable": false,
+          "barcode": null,
+          "fulfillment_service": "gift_card",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": false,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374101280,
+          "inventory_quantity": -1,
+          "old_inventory_quantity": -1,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020421408",
+          "image_id": null
+        },
+        {
+          "id": 50679020454176,
+          "product_id": 10044684632352,
+          "title": "$25",
+          "price": "25.00",
+          "position": 2,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "$25",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-08T10:07:58-04:00",
+          "taxable": false,
+          "barcode": null,
+          "fulfillment_service": "gift_card",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": false,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374134048,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020454176",
+          "image_id": null
+        },
+        {
+          "id": 50679020486944,
+          "product_id": 10044684632352,
+          "title": "$50",
+          "price": "50.00",
+          "position": 3,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "$50",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-08T10:07:58-04:00",
+          "taxable": false,
+          "barcode": null,
+          "fulfillment_service": "gift_card",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": false,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374166816,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020486944",
+          "image_id": null
+        },
+        {
+          "id": 50679020519712,
+          "product_id": 10044684632352,
+          "title": "$100",
+          "price": "100.00",
+          "position": 4,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "$100",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-08T10:07:58-04:00",
+          "taxable": false,
+          "barcode": null,
+          "fulfillment_service": "gift_card",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": false,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374199584,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020519712",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685837959456,
+          "product_id": 10044684632352,
+          "name": "Denominations",
+          "position": 1,
+          "values": [
+            "$10",
+            "$25",
+            "$50",
+            "$100"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347460896,
+          "alt": "Gift card that shows text: Generated data gift card",
+          "position": 1,
+          "product_id": 10044684632352,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762246432",
+          "width": 2881,
+          "height": 2881,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/gift_card.png?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347460896,
+        "alt": "Gift card that shows text: Generated data gift card",
+        "position": 1,
+        "product_id": 10044684632352,
+        "created_at": "2025-09-08T10:07:58-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762246432",
+        "width": 2881,
+        "height": 2881,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/gift_card.png?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046113022240,
+      "title": "LED High Tops",
+      "body_html": "<p>Black high top shoes with green LED lights in the sole, tied up with laces and a buckle.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:54-04:00",
+      "handle": "led-high-tops",
+      "updated_at": "2025-09-09T13:22:57-04:00",
+      "published_at": "2025-09-09T13:22:54-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "men",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046113022240",
+      "variants": [
+        {
+          "id": 50683679703328,
+          "product_id": 10046113022240,
+          "title": "Default Title",
+          "price": "80.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:54-04:00",
+          "updated_at": "2025-09-09T13:22:54-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707085156640,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679703328",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558902048,
+          "product_id": 10046113022240,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604878135584,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046113022240,
+          "created_at": "2025-09-09T13:22:54-04:00",
+          "updated_at": "2025-09-09T13:22:55-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559265575200",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/putting-on-your-shoes_925x_147183fe-6c1a-4d78-803f-34d6968cdcd2.jpg?v=1757438576",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604878135584,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046113022240,
+        "created_at": "2025-09-09T13:22:54-04:00",
+        "updated_at": "2025-09-09T13:22:55-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559265575200",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/putting-on-your-shoes_925x_147183fe-6c1a-4d78-803f-34d6968cdcd2.jpg?v=1757438576",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112792864,
+      "title": "Long Sleeve Cotton Top",
+      "body_html": "<p>Black cotton womens top, with long sleeves, no collar and a thick hem.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:46-04:00",
+      "handle": "longsleeve-cotton-top",
+      "updated_at": "2025-09-09T13:22:49-04:00",
+      "published_at": "2025-09-09T13:22:46-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112792864",
+      "variants": [
+        {
+          "id": 50683679473952,
+          "product_id": 10046112792864,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:46-04:00",
+          "updated_at": "2025-09-09T13:22:46-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084927264,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679473952",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558672672,
+          "product_id": 10046112792864,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604877054240,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112792864,
+          "created_at": "2025-09-09T13:22:46-04:00",
+          "updated_at": "2025-09-09T13:22:47-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264526624",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/woman-outside-brownstone_925x_4eae9143-b98d-46da-b088-dd0c16f1f11b.jpg?v=1757438568",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604877054240,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112792864,
+        "created_at": "2025-09-09T13:22:46-04:00",
+        "updated_at": "2025-09-09T13:22:47-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264526624",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/woman-outside-brownstone_925x_4eae9143-b98d-46da-b088-dd0c16f1f11b.jpg?v=1757438568",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112629024,
+      "title": "Navy Sports Jacket",
+      "body_html": "<p>Long-sleeved navy waterproof jacket in thin, polyester fabric with a soft mesh inside. The durable water-repellent finish means you'll be kept comfortable and protected when out in all weathers.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:40-04:00",
+      "handle": "navy-sport-jacket",
+      "updated_at": "2025-09-09T13:22:43-04:00",
+      "published_at": "2025-09-09T13:22:40-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "men",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112629024",
+      "variants": [
+        {
+          "id": 50683679310112,
+          "product_id": 10046112629024,
+          "title": "Default Title",
+          "price": "60.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:40-04:00",
+          "updated_at": "2025-09-09T13:22:40-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084763424,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679310112",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558508832,
+          "product_id": 10046112629024,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876497184,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112629024,
+          "created_at": "2025-09-09T13:22:40-04:00",
+          "updated_at": "2025-09-09T13:22:42-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264035104",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/mens-fall-fashion-jacket_925x_367c451f-1bc8-40de-a01d-805caf3e66a4.jpg?v=1757438562",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876497184,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112629024,
+        "created_at": "2025-09-09T13:22:40-04:00",
+        "updated_at": "2025-09-09T13:22:42-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264035104",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/mens-fall-fashion-jacket_925x_367c451f-1bc8-40de-a01d-805caf3e66a4.jpg?v=1757438562",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112366880,
+      "title": "Ocean Blue Shirt",
+      "body_html": "<p>Ocean blue cotton shirt with a narrow collar and buttons down the front and long sleeves. Comfortable fit and tiled kalidoscope patterns.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:32-04:00",
+      "handle": "ocean-blue-shirt",
+      "updated_at": "2025-09-09T13:22:35-04:00",
+      "published_at": "2025-09-09T13:22:32-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "men",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112366880",
+      "variants": [
+        {
+          "id": 50683678982432,
+          "product_id": 10046112366880,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:32-04:00",
+          "updated_at": "2025-09-09T13:22:32-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084435744,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683678982432",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558246688,
+          "product_id": 10046112366880,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604875645216,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112366880,
+          "created_at": "2025-09-09T13:22:32-04:00",
+          "updated_at": "2025-09-09T13:22:33-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559263215904",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/young-man-in-bright-fashion_925x_c65fe041-0632-4568-9c90-963e1ab642a2.jpg?v=1757438554",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604875645216,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112366880,
+        "created_at": "2025-09-09T13:22:32-04:00",
+        "updated_at": "2025-09-09T13:22:33-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559263215904",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/young-man-in-bright-fashion_925x_c65fe041-0632-4568-9c90-963e1ab642a2.jpg?v=1757438554",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112891168,
+      "title": "Olive Green Jacket",
+      "body_html": "<p>Loose fitting olive green jacket with buttons and large pockets. Multicoloured pattern on the front of the shoulders.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:49-04:00",
+      "handle": "olive-green-jacket",
+      "updated_at": "2025-09-09T13:22:52-04:00",
+      "published_at": "2025-09-09T13:22:49-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112891168",
+      "variants": [
+        {
+          "id": 50683679572256,
+          "product_id": 10046112891168,
+          "title": "Default Title",
+          "price": "65.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:49-04:00",
+          "updated_at": "2025-09-09T13:22:49-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707085025568,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679572256",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558770976,
+          "product_id": 10046112891168,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604877512992,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112891168,
+          "created_at": "2025-09-09T13:22:49-04:00",
+          "updated_at": "2025-09-09T13:22:51-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264985376",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/urban-fashion_925x_d187a64a-fd06-458a-bedf-b2b6c22ef079.jpg?v=1757438571",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604877512992,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112891168,
+        "created_at": "2025-09-09T13:22:49-04:00",
+        "updated_at": "2025-09-09T13:22:51-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264985376",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/urban-fashion_925x_d187a64a-fd06-458a-bedf-b2b6c22ef079.jpg?v=1757438571",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046121738528,
+      "title": "products",
+      "body_html": "",
+      "vendor": "rakshit-xeno-test",
+      "product_type": "",
+      "created_at": "2025-09-09T13:40:17-04:00",
+      "handle": "products",
+      "updated_at": "2025-09-09T13:44:01-04:00",
+      "published_at": "2025-09-09T13:40:21-04:00",
+      "template_suffix": "",
+      "published_scope": "global",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046121738528",
+      "variants": [
+        {
+          "id": 50683700019488,
+          "product_id": 10046121738528,
+          "title": "Default Title",
+          "price": "0.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:40:17-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": false,
+          "barcode": "",
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707106914592,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683700019488",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687569092896,
+          "product_id": 10046121738528,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [],
+      "image": null
+    },
+    {
+      "id": 10046112956704,
+      "title": "Red Sports Tee",
+      "body_html": "<p>Women's red sporty t-shirt with colorful details on the sleeves and a small white pocket.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:51-04:00",
+      "handle": "red-sports-tee",
+      "updated_at": "2025-09-09T13:22:54-04:00",
+      "published_at": "2025-09-09T13:22:51-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112956704",
+      "variants": [
+        {
+          "id": 50683679637792,
+          "product_id": 10046112956704,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:52-04:00",
+          "updated_at": "2025-09-09T13:22:52-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707085091104,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679637792",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558836512,
+          "product_id": 10046112956704,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604877906208,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112956704,
+          "created_at": "2025-09-09T13:22:52-04:00",
+          "updated_at": "2025-09-09T13:22:53-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559265378592",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/womens-red-t-shirt_925x_317e70ff-553c-47a1-806b-a48e4d3fc0a6.jpg?v=1757438573",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604877906208,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112956704,
+        "created_at": "2025-09-09T13:22:52-04:00",
+        "updated_at": "2025-09-09T13:22:53-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559265378592",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/womens-red-t-shirt_925x_317e70ff-553c-47a1-806b-a48e4d3fc0a6.jpg?v=1757438573",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684960032,
+      "title": "Selling Plans Ski Wax",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "accessories",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "selling-plans-ski-wax",
+      "updated_at": "2025-09-09T13:44:01-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684960032",
+      "variants": [
+        {
+          "id": 50679020978464,
+          "product_id": 10044684960032,
+          "title": "Selling Plans Ski Wax",
+          "price": "24.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Selling Plans Ski Wax",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 57,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 2,
+          "weight_unit": "oz",
+          "inventory_item_id": 52702374658336,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020978464",
+          "image_id": 50590347723040
+        },
+        {
+          "id": 50679021011232,
+          "product_id": 10044684960032,
+          "title": "Special Selling Plans Ski Wax",
+          "price": "49.95",
+          "position": 2,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Special Selling Plans Ski Wax",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 71,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 2.5,
+          "weight_unit": "oz",
+          "inventory_item_id": 52702374691104,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021011232",
+          "image_id": 50590347755808
+        },
+        {
+          "id": 50679021044000,
+          "product_id": 10044684960032,
+          "title": "Sample Selling Plans Ski Wax",
+          "price": "9.95",
+          "position": 3,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Sample Selling Plans Ski Wax",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 14,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0.5,
+          "weight_unit": "oz",
+          "inventory_item_id": 52702374723872,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021044000",
+          "image_id": 50590347788576
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838287136,
+          "product_id": 10044684960032,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Selling Plans Ski Wax",
+            "Special Selling Plans Ski Wax",
+            "Sample Selling Plans Ski Wax"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347723040,
+          "alt": "A bar of golden yellow wax",
+          "position": 1,
+          "product_id": 10044684960032,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762541344",
+          "width": 2881,
+          "height": 2881,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/snowboard_wax.png?v=1757340482",
+          "variant_ids": [
+            50679020978464
+          ]
+        },
+        {
+          "id": 50590347755808,
+          "alt": "A bar of purple wax",
+          "position": 2,
+          "product_id": 10044684960032,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762639648",
+          "width": 2881,
+          "height": 2881,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/wax-special.png?v=1757340481",
+          "variant_ids": [
+            50679021011232
+          ]
+        },
+        {
+          "id": 50590347788576,
+          "alt": "a small cube of wax",
+          "position": 3,
+          "product_id": 10044684960032,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762672416",
+          "width": 2881,
+          "height": 2881,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/sample-normal-wax.png?v=1757340481",
+          "variant_ids": [
+            50679021044000
+          ]
+        }
+      ],
+      "image": {
+        "id": 50590347723040,
+        "alt": "A bar of golden yellow wax",
+        "position": 1,
+        "product_id": 10044684960032,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762541344",
+        "width": 2881,
+        "height": 2881,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/snowboard_wax.png?v=1757340482",
+        "variant_ids": [
+          50679020978464
+        ]
+      }
+    },
+    {
+      "id": 10046112760096,
+      "title": "Silk Summer Top",
+      "body_html": "<p>Silk womens top with short sleeves and number pattern.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:45-04:00",
+      "handle": "silk-summer-top",
+      "updated_at": "2025-09-09T13:22:47-04:00",
+      "published_at": "2025-09-09T13:22:45-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112760096",
+      "variants": [
+        {
+          "id": 50683679441184,
+          "product_id": 10046112760096,
+          "title": "Default Title",
+          "price": "70.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:45-04:00",
+          "updated_at": "2025-09-09T13:22:45-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084894496,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679441184",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558639904,
+          "product_id": 10046112760096,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876988704,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112760096,
+          "created_at": "2025-09-09T13:22:45-04:00",
+          "updated_at": "2025-09-09T13:22:46-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264493856",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/young-hip-woman-at-carnival_925x_386f430f-717b-4bd2-8c2f-ac51e0b58541.jpg?v=1757438567",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876988704,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112760096,
+        "created_at": "2025-09-09T13:22:45-04:00",
+        "updated_at": "2025-09-09T13:22:46-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264493856",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/young-hip-woman-at-carnival_925x_386f430f-717b-4bd2-8c2f-ac51e0b58541.jpg?v=1757438567",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10045826695456,
+      "title": "snowboard",
+      "body_html": "<p>hey we have snowboard </p>",
+      "vendor": "rakshit-xeno-test",
+      "product_type": "",
+      "created_at": "2025-09-09T06:27:19-04:00",
+      "handle": "snowboard",
+      "updated_at": "2025-09-09T06:57:16-04:00",
+      "published_at": "2025-09-09T06:27:24-04:00",
+      "template_suffix": "",
+      "published_scope": "global",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10045826695456",
+      "variants": [
+        {
+          "id": 50682613236000,
+          "product_id": 10045826695456,
+          "title": "Default Title",
+          "price": "20000.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T06:27:19-04:00",
+          "updated_at": "2025-09-09T06:28:35-04:00",
+          "taxable": true,
+          "barcode": "",
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52706011152672,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50682613236000",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687200911648,
+          "product_id": 10045826695456,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [],
+      "image": null
+    },
+    {
+      "id": 10046089330976,
+      "title": "snowboard",
+      "body_html": "",
+      "vendor": "rakshit-xeno-test",
+      "product_type": "",
+      "created_at": "2025-09-09T12:59:18-04:00",
+      "handle": "snowboard-1",
+      "updated_at": "2025-09-09T13:01:08-04:00",
+      "published_at": "2025-09-09T12:59:21-04:00",
+      "template_suffix": "",
+      "published_scope": "global",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046089330976",
+      "variants": [
+        {
+          "id": 50683622228256,
+          "product_id": 10046089330976,
+          "title": "Default Title",
+          "price": "0.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T12:59:18-04:00",
+          "updated_at": "2025-09-09T12:59:18-04:00",
+          "taxable": true,
+          "barcode": "",
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707021127968,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683622228256",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687532720416,
+          "product_id": 10046089330976,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [],
+      "image": null
+    },
+    {
+      "id": 10046101913888,
+      "title": "snowboard",
+      "body_html": "",
+      "vendor": "rakshit-xeno-test",
+      "product_type": "",
+      "created_at": "2025-09-09T13:08:15-04:00",
+      "handle": "snowboard-2",
+      "updated_at": "2025-09-09T13:08:22-04:00",
+      "published_at": "2025-09-09T13:08:17-04:00",
+      "template_suffix": "",
+      "published_scope": "global",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046101913888",
+      "variants": [
+        {
+          "id": 50683643461920,
+          "product_id": 10046101913888,
+          "title": "Default Title",
+          "price": "0.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:08:15-04:00",
+          "updated_at": "2025-09-09T13:08:15-04:00",
+          "taxable": true,
+          "barcode": "",
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707048915232,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683643461920",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687546122528,
+          "product_id": 10046101913888,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [],
+      "image": null
+    },
+    {
+      "id": 10046112661792,
+      "title": "Soft Winter Jacket",
+      "body_html": "<p>Thick black winter jacket, with soft fleece lining. Perfect for those cold weather days.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:41-04:00",
+      "handle": "dark-winter-jacket",
+      "updated_at": "2025-09-09T13:22:44-04:00",
+      "published_at": "2025-09-09T13:22:41-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112661792",
+      "variants": [
+        {
+          "id": 50683679342880,
+          "product_id": 10046112661792,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:41-04:00",
+          "updated_at": "2025-09-09T13:22:41-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084796192,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679342880",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558541600,
+          "product_id": 10046112661792,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876628256,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112661792,
+          "created_at": "2025-09-09T13:22:41-04:00",
+          "updated_at": "2025-09-09T13:22:43-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264133408",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/smiling-woman-on-snowy-afternoon_925x_52bc7e9b-fac3-4a52-ba0f-c26a7ffe43d9.jpg?v=1757438563",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876628256,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112661792,
+        "created_at": "2025-09-09T13:22:41-04:00",
+        "updated_at": "2025-09-09T13:22:43-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264133408",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/smiling-woman-on-snowy-afternoon_925x_52bc7e9b-fac3-4a52-ba0f-c26a7ffe43d9.jpg?v=1757438563",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112530720,
+      "title": "Striped Silk Blouse",
+      "body_html": "<p>Ultra-stylish black and red striped silk blouse with buckle collar and matching button pants.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:36-04:00",
+      "handle": "striped-silk-blouse",
+      "updated_at": "2025-09-09T13:22:39-04:00",
+      "published_at": "2025-09-09T13:22:36-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112530720",
+      "variants": [
+        {
+          "id": 50683679211808,
+          "product_id": 10046112530720,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:37-04:00",
+          "updated_at": "2025-09-09T13:22:37-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084665120,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679211808",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558410528,
+          "product_id": 10046112530720,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876169504,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112530720,
+          "created_at": "2025-09-09T13:22:37-04:00",
+          "updated_at": "2025-09-09T13:22:38-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559263707424",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/striped-blouse-fashion_925x_3371f22f-e49c-4c05-b400-956d15c11bdc.jpg?v=1757438559",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876169504,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112530720,
+        "created_at": "2025-09-09T13:22:37-04:00",
+        "updated_at": "2025-09-09T13:22:38-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559263707424",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/striped-blouse-fashion_925x_3371f22f-e49c-4c05-b400-956d15c11bdc.jpg?v=1757438559",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112989472,
+      "title": "Striped Skirt and Top",
+      "body_html": "<p>Black cotton top with matching striped skirt.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:53-04:00",
+      "handle": "striped-skirt-and-top",
+      "updated_at": "2025-09-09T13:22:55-04:00",
+      "published_at": "2025-09-09T13:22:53-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112989472",
+      "variants": [
+        {
+          "id": 50683679670560,
+          "product_id": 10046112989472,
+          "title": "Default Title",
+          "price": "50.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:53-04:00",
+          "updated_at": "2025-09-09T13:22:53-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707085123872,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679670560",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558869280,
+          "product_id": 10046112989472,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604878004512,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112989472,
+          "created_at": "2025-09-09T13:22:53-04:00",
+          "updated_at": "2025-09-09T13:22:54-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559265444128",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/woman-in-the-city_925x_5b2167f7-8a80-44cf-a08c-03f9f96d35f2.jpg?v=1757438575",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604878004512,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112989472,
+        "created_at": "2025-09-09T13:22:53-04:00",
+        "updated_at": "2025-09-09T13:22:54-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559265444128",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/woman-in-the-city_925x_5b2167f7-8a80-44cf-a08c-03f9f96d35f2.jpg?v=1757438575",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044685123872,
+      "title": "The 3p Fulfilled Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:08:00-04:00",
+      "handle": "the-3p-fulfilled-snowboard",
+      "updated_at": "2025-09-09T06:57:16-04:00",
+      "published_at": "2025-09-08T10:08:01-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044685123872",
+      "variants": [
+        {
+          "id": 50679021207840,
+          "product_id": 10044685123872,
+          "title": "Default Title",
+          "price": "2629.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": "sku-hosted-1",
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374887712,
+          "inventory_quantity": 20,
+          "old_inventory_quantity": 20,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021207840",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838450976,
+          "product_id": 10044685123872,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590348050720,
+          "alt": "Top and bottom view of a snowboard. The top view shows 7 stacked hexagons and the bottom view\n          shows a small, centred hexagonal logo for Hydrogen.",
+          "position": 1,
+          "product_id": 10044685123872,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:02-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762836256",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_b9e0da7f-db89-4d41-83f0-7f417b02831d.jpg?v=1757340482",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590348050720,
+        "alt": "Top and bottom view of a snowboard. The top view shows 7 stacked hexagons and the bottom view\n          shows a small, centred hexagonal logo for Hydrogen.",
+        "position": 1,
+        "product_id": 10044685123872,
+        "created_at": "2025-09-08T10:08:00-04:00",
+        "updated_at": "2025-09-08T10:08:02-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762836256",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_b9e0da7f-db89-4d41-83f0-7f417b02831d.jpg?v=1757340482",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684861728,
+      "title": "The Archived Snowboard",
+      "body_html": null,
+      "vendor": "Snowboard Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-archived-snowboard",
+      "updated_at": "2025-09-08T22:47:26-04:00",
+      "published_at": null,
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Archived, Premium, Snow, Snowboard, Sport, Winter",
+      "status": "archived",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684861728",
+      "variants": [
+        {
+          "id": 50679020880160,
+          "product_id": 10044684861728,
+          "title": "Default Title",
+          "price": "629.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374560032,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020880160",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838188832,
+          "product_id": 10044684861728,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347690272,
+          "alt": "The top and bottom view of a snowboard.The top view is a gradient light purple and dark purple\n        with a cube geometric pattern. The bottom view blue with light blue octagon geometric pattern.",
+          "position": 1,
+          "product_id": 10044684861728,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762508576",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_52f8e304-92d9-4a36-82af-50df8fe31c69.jpg?v=1757340480",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347690272,
+        "alt": "The top and bottom view of a snowboard.The top view is a gradient light purple and dark purple\n        with a cube geometric pattern. The bottom view blue with light blue octagon geometric pattern.",
+        "position": 1,
+        "product_id": 10044684861728,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762508576",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_52f8e304-92d9-4a36-82af-50df8fe31c69.jpg?v=1757340480",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684828960,
+      "title": "The Collection Snowboard: Hydrogen",
+      "body_html": null,
+      "vendor": "Hydrogen Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-collection-snowboard-hydrogen",
+      "updated_at": "2025-09-09T06:57:15-04:00",
+      "published_at": "2025-09-08T10:08:01-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684828960",
+      "variants": [
+        {
+          "id": 50679020749088,
+          "product_id": 10044684828960,
+          "title": "Default Title",
+          "price": "600.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374297888,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020749088",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838156064,
+          "product_id": 10044684828960,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347657504,
+          "alt": "Top and bottom view of a snowboard. The top view shows stylized hydrogen bonds and the bottom view\n        shows “H2” in a brush script typeface.",
+          "position": 1,
+          "product_id": 10044684828960,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762443040",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_0a40b01b-5021-48c1-80d1-aa8ab4876d3d.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347657504,
+        "alt": "Top and bottom view of a snowboard. The top view shows stylized hydrogen bonds and the bottom view\n        shows “H2” in a brush script typeface.",
+        "position": 1,
+        "product_id": 10044684828960,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762443040",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_0a40b01b-5021-48c1-80d1-aa8ab4876d3d.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044685156640,
+      "title": "The Collection Snowboard: Liquid",
+      "body_html": null,
+      "vendor": "Hydrogen Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:08:00-04:00",
+      "handle": "the-collection-snowboard-liquid",
+      "updated_at": "2025-09-09T06:57:16-04:00",
+      "published_at": "2025-09-08T10:08:01-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044685156640",
+      "variants": [
+        {
+          "id": 50679021240608,
+          "product_id": 10044685156640,
+          "title": "Default Title",
+          "price": "749.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374920480,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021240608",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838483744,
+          "product_id": 10044685156640,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590348083488,
+          "alt": "Top and bottom view of a snowboard. The top view shows a stylized scene of water, trees, mountains,\n        sky and a moon in blue colours. The bottom view has a blue liquid, drippy background with the text “liquid” in\n        a stylized script typeface.",
+          "position": 1,
+          "product_id": 10044685156640,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:02-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762869024",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_b13ad453-477c-4ed1-9b43-81f3345adfd6.jpg?v=1757340482",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590348083488,
+        "alt": "Top and bottom view of a snowboard. The top view shows a stylized scene of water, trees, mountains,\n        sky and a moon in blue colours. The bottom view has a blue liquid, drippy background with the text “liquid” in\n        a stylized script typeface.",
+        "position": 1,
+        "product_id": 10044685156640,
+        "created_at": "2025-09-08T10:08:00-04:00",
+        "updated_at": "2025-09-08T10:08:02-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762869024",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_b13ad453-477c-4ed1-9b43-81f3345adfd6.jpg?v=1757340482",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044685025568,
+      "title": "The Collection Snowboard: Oxygen",
+      "body_html": null,
+      "vendor": "Hydrogen Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-collection-snowboard-oxygen",
+      "updated_at": "2025-09-09T13:44:01-04:00",
+      "published_at": "2025-09-08T10:08:01-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044685025568",
+      "variants": [
+        {
+          "id": 50679021109536,
+          "product_id": 10044685025568,
+          "title": "Default Title",
+          "price": "1025.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374789408,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021109536",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838352672,
+          "product_id": 10044685025568,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347952416,
+          "alt": "Top and bottom view of a snowboard. The top view shows a stylized scene of trees, mountains, sky and\n        a sun in red colours. The bottom view has blue wavy lines in the background with the text “Oxygen” in a\n        stylized script typeface.",
+          "position": 1,
+          "product_id": 10044685025568,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762737952",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_d624f226-0a89-4fe1-b333-0d1548b43c06.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347952416,
+        "alt": "Top and bottom view of a snowboard. The top view shows a stylized scene of trees, mountains, sky and\n        a sun in red colours. The bottom view has blue wavy lines in the background with the text “Oxygen” in a\n        stylized script typeface.",
+        "position": 1,
+        "product_id": 10044685025568,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762737952",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_d624f226-0a89-4fe1-b333-0d1548b43c06.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684730656,
+      "title": "The Compare at Price Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-compare-at-price-snowboard",
+      "updated_at": "2025-09-09T06:57:14-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684730656",
+      "variants": [
+        {
+          "id": 50679020847392,
+          "product_id": 10044684730656,
+          "title": "Default Title",
+          "price": "785.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": "885.95",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374363424,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020847392",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838090528,
+          "product_id": 10044684730656,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347591968,
+          "alt": "Top and bottom view of a snowboard. The top view shows pixelated clouds, with the top-most one being\n        the shape of the Shopify bag logo. The bottom view has a pixelated cloudy sky with blue, pink and purple\n        colours.",
+          "position": 1,
+          "product_id": 10044684730656,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762410272",
+          "width": 3097,
+          "height": 3908,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/snowboard_sky.png?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347591968,
+        "alt": "Top and bottom view of a snowboard. The top view shows pixelated clouds, with the top-most one being\n        the shape of the Shopify bag logo. The bottom view has a pixelated cloudy sky with blue, pink and purple\n        colours.",
+        "position": 1,
+        "product_id": 10044684730656,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762410272",
+        "width": 3097,
+        "height": 3908,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/snowboard_sky.png?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684697888,
+      "title": "The Complete Snowboard",
+      "body_html": "This <b>PREMIUM</b> <i>snowboard</i> is so <b>SUPER</b><i>DUPER</i> awesome!",
+      "vendor": "Snowboard Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-complete-snowboard",
+      "updated_at": "2025-09-09T13:44:01-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Premium, Snow, Snowboard, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684697888",
+      "variants": [
+        {
+          "id": 50679020618016,
+          "product_id": 10044684697888,
+          "title": "Ice",
+          "price": "699.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Ice",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 4536,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 10,
+          "weight_unit": "lb",
+          "inventory_item_id": 52702374396192,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020618016",
+          "image_id": null
+        },
+        {
+          "id": 50679020650784,
+          "product_id": 10044684697888,
+          "title": "Dawn",
+          "price": "699.95",
+          "position": 2,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Dawn",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 4536,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 10,
+          "weight_unit": "lb",
+          "inventory_item_id": 52702374428960,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020650784",
+          "image_id": null
+        },
+        {
+          "id": 50679020683552,
+          "product_id": 10044684697888,
+          "title": "Powder",
+          "price": "699.95",
+          "position": 3,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Powder",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 4536,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 10,
+          "weight_unit": "lb",
+          "inventory_item_id": 52702374461728,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020683552",
+          "image_id": null
+        },
+        {
+          "id": 50679020781856,
+          "product_id": 10044684697888,
+          "title": "Electric",
+          "price": "699.95",
+          "position": 4,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Electric",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 4536,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 10,
+          "weight_unit": "lb",
+          "inventory_item_id": 52702374494496,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020781856",
+          "image_id": null
+        },
+        {
+          "id": 50679020814624,
+          "product_id": 10044684697888,
+          "title": "Sunset",
+          "price": "699.95",
+          "position": 5,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Sunset",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 4536,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 10,
+          "weight_unit": "lb",
+          "inventory_item_id": 52702374527264,
+          "inventory_quantity": 10,
+          "old_inventory_quantity": 10,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020814624",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838024992,
+          "product_id": 10044684697888,
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Ice",
+            "Dawn",
+            "Powder",
+            "Electric",
+            "Sunset"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347559200,
+          "alt": "Top and bottom view of a snowboard. The top view shows abstract circles and lines in shades of\n          teal. The bottom view shows abstract circles and lines in shades of purple and blue with the text “SHOPIFY”\n          in a sans serif typeface on top.",
+          "position": 1,
+          "product_id": 10044684697888,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762344736",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_589fc064-24a2-4236-9eaf-13b2bd35d21d.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347559200,
+        "alt": "Top and bottom view of a snowboard. The top view shows abstract circles and lines in shades of\n          teal. The bottom view shows abstract circles and lines in shades of purple and blue with the text “SHOPIFY”\n          in a sans serif typeface on top.",
+        "position": 1,
+        "product_id": 10044684697888,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762344736",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_589fc064-24a2-4236-9eaf-13b2bd35d21d.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684665120,
+      "title": "The Draft Snowboard",
+      "body_html": null,
+      "vendor": "Snowboard Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-draft-snowboard",
+      "updated_at": "2025-09-09T13:44:01-04:00",
+      "published_at": null,
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "",
+      "status": "draft",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684665120",
+      "variants": [
+        {
+          "id": 50679020552480,
+          "product_id": 10044684665120,
+          "title": "Default Title",
+          "price": "2629.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-09T13:44:01-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374232352,
+          "inventory_quantity": 20,
+          "old_inventory_quantity": 20,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020552480",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685837992224,
+          "product_id": 10044684665120,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347526432,
+          "alt": "Top and bottom view of a snowboard.The top view shows the text “hydrogen” in overlapping blue,\n          pink and black font. The bottom view is a purple to blue gradient with white geometric pattern overlay.",
+          "position": 1,
+          "product_id": 10044684665120,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762311968",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_5127218a-8f6c-498f-b489-09242c0fab0a.jpg?v=1757340480",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347526432,
+        "alt": "Top and bottom view of a snowboard.The top view shows the text “hydrogen” in overlapping blue,\n          pink and black font. The bottom view is a purple to blue gradient with white geometric pattern overlay.",
+        "position": 1,
+        "product_id": 10044684665120,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762311968",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_5127218a-8f6c-498f-b489-09242c0fab0a.jpg?v=1757340480",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684927264,
+      "title": "The Hidden Snowboard",
+      "body_html": null,
+      "vendor": "Snowboard Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-hidden-snowboard",
+      "updated_at": "2025-09-09T06:57:15-04:00",
+      "published_at": null,
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Premium, Snow, Snowboard, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684927264",
+      "variants": [
+        {
+          "id": 50679020945696,
+          "product_id": 10044684927264,
+          "title": "Default Title",
+          "price": "749.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374625568,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020945696",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838254368,
+          "product_id": 10044684927264,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347886880,
+          "alt": "The top view and bottom view of a snowboard. The top view is black with a singular peach cube.\n        The bottom view has a graphic of a stack of blocks in a gradient from light blue, to pink to peach.",
+          "position": 1,
+          "product_id": 10044684927264,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762574112",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347886880,
+        "alt": "The top view and bottom view of a snowboard. The top view is black with a singular peach cube.\n        The bottom view has a graphic of a stack of blocks in a gradient from light blue, to pink to peach.",
+        "position": 1,
+        "product_id": 10044684927264,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762574112",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684599584,
+      "title": "The Inventory Not Tracked Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:58-04:00",
+      "handle": "the-inventory-not-tracked-snowboard",
+      "updated_at": "2025-09-09T06:57:14-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684599584",
+      "variants": [
+        {
+          "id": 50679020388640,
+          "product_id": 10044684599584,
+          "title": "Default Title",
+          "price": "949.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": "sku-untracked-1",
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374068512,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020388640",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685837926688,
+          "product_id": 10044684599584,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347428128,
+          "alt": "Top and bottom view of a snowboard. The top view shows a centred hexagonal logo for Hydrogen that\n          appears to radiate outwards, as well as some overlapping hexagons at the bottom. The bottom view shows an\n          abstract angular grid in purples.",
+          "position": 1,
+          "product_id": 10044684599584,
+          "created_at": "2025-09-08T10:07:58-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762279200",
+          "width": 3097,
+          "height": 3908,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/snowboard_purple_hydrogen.png?v=1757340482",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347428128,
+        "alt": "Top and bottom view of a snowboard. The top view shows a centred hexagonal logo for Hydrogen that\n          appears to radiate outwards, as well as some overlapping hexagons at the bottom. The bottom view shows an\n          abstract angular grid in purples.",
+        "position": 1,
+        "product_id": 10044684599584,
+        "created_at": "2025-09-08T10:07:58-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762279200",
+        "width": 3097,
+        "height": 3908,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/snowboard_purple_hydrogen.png?v=1757340482",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684796192,
+      "title": "The Minimal Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-minimal-snowboard",
+      "updated_at": "2025-09-09T06:57:15-04:00",
+      "published_at": null,
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684796192",
+      "variants": [
+        {
+          "id": 50679020585248,
+          "product_id": 10044684796192,
+          "title": "Default Title",
+          "price": "885.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374265120,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020585248",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838123296,
+          "product_id": 10044684796192,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [],
+      "image": null
+    },
+    {
+      "id": 10044685058336,
+      "title": "The Multi-location Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:08:00-04:00",
+      "handle": "the-multi-location-snowboard",
+      "updated_at": "2025-09-09T06:57:16-04:00",
+      "published_at": "2025-09-08T10:08:00-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Premium, Snow, Snowboard, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044685058336",
+      "variants": [
+        {
+          "id": 50679021142304,
+          "product_id": 10044685058336,
+          "title": "Default Title",
+          "price": "729.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374822176,
+          "inventory_quantity": 100,
+          "old_inventory_quantity": 100,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021142304",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838385440,
+          "product_id": 10044685058336,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347985184,
+          "alt": "Top and bottom view of a snowboard. The top view shows a pixelated Shopify bag logo and a\n        pixelated character reviewing a clipboard with a questioning expression with a bright green-blue background.\n        The bottom view is a pattern of many pixel characters with a bright green-blue background.",
+          "position": 1,
+          "product_id": 10044685058336,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762770720",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_0a4e9096-021a-4c1e-8750-24b233166a12.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347985184,
+        "alt": "Top and bottom view of a snowboard. The top view shows a pixelated Shopify bag logo and a\n        pixelated character reviewing a clipboard with a questioning expression with a bright green-blue background.\n        The bottom view is a pattern of many pixel characters with a bright green-blue background.",
+        "position": 1,
+        "product_id": 10044685058336,
+        "created_at": "2025-09-08T10:08:00-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762770720",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_0a4e9096-021a-4c1e-8750-24b233166a12.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044685091104,
+      "title": "The Multi-managed Snowboard",
+      "body_html": null,
+      "vendor": "Multi-managed Vendor",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:08:00-04:00",
+      "handle": "the-multi-managed-snowboard",
+      "updated_at": "2025-09-09T06:57:16-04:00",
+      "published_at": "2025-09-08T10:08:00-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Premium, Snow, Snowboard, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044685091104",
+      "variants": [
+        {
+          "id": 50679021175072,
+          "product_id": 10044685091104,
+          "title": "Default Title",
+          "price": "629.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": "sku-managed-1",
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374854944,
+          "inventory_quantity": 100,
+          "old_inventory_quantity": 100,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679021175072",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838418208,
+          "product_id": 10044685091104,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590348017952,
+          "alt": "Top and bottom view of a snowboard. The top view shows an illustration with varied outlined shapes\n        in black. The bottom view shows a black box character with an H pointing, and surrounded by black outlined\n        illustrative elements.",
+          "position": 1,
+          "product_id": 10044685091104,
+          "created_at": "2025-09-08T10:08:00-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762803488",
+          "width": 1600,
+          "height": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_9129b69a-0c7b-4f66-b6cf-c4222f18028a.jpg?v=1757340482",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590348017952,
+        "alt": "Top and bottom view of a snowboard. The top view shows an illustration with varied outlined shapes\n        in black. The bottom view shows a black box character with an H pointing, and surrounded by black outlined\n        illustrative elements.",
+        "position": 1,
+        "product_id": 10044685091104,
+        "created_at": "2025-09-08T10:08:00-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762803488",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_9129b69a-0c7b-4f66-b6cf-c4222f18028a.jpg?v=1757340482",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684763424,
+      "title": "The Out of Stock Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-out-of-stock-snowboard",
+      "updated_at": "2025-09-09T06:57:15-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "Accessory, Sport, Winter",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684763424",
+      "variants": [
+        {
+          "id": 50679020716320,
+          "product_id": 10044684763424,
+          "title": "Default Title",
+          "price": "885.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374330656,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020716320",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838057760,
+          "product_id": 10044684763424,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347624736,
+          "alt": "Top and bottom view of a snowboard. The top view shows a toggle at the top in shades of blue and\n        yellow. The bottom view shows an abstract illustration of toggles in blues and yellows.",
+          "position": 1,
+          "product_id": 10044684763424,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:01-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762377504",
+          "width": 3908,
+          "height": 3908,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_f44a9605-cd62-464d-b095-d45cdaa0d0d7.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347624736,
+        "alt": "Top and bottom view of a snowboard. The top view shows a toggle at the top in shades of blue and\n        yellow. The bottom view shows an abstract illustration of toggles in blues and yellows.",
+        "position": 1,
+        "product_id": 10044684763424,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:01-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762377504",
+        "width": 3908,
+        "height": 3908,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main_f44a9605-cd62-464d-b095-d45cdaa0d0d7.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10044684894496,
+      "title": "The Videographer Snowboard",
+      "body_html": null,
+      "vendor": "rakshit-xeno-test",
+      "product_type": "snowboard",
+      "created_at": "2025-09-08T10:07:59-04:00",
+      "handle": "the-videographer-snowboard",
+      "updated_at": "2025-09-09T06:57:15-04:00",
+      "published_at": "2025-09-08T10:07:59-04:00",
+      "template_suffix": null,
+      "published_scope": "web",
+      "tags": "",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10044684894496",
+      "variants": [
+        {
+          "id": 50679020912928,
+          "product_id": 10044684894496,
+          "title": "Default Title",
+          "price": "885.95",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:07:59-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": "shopify",
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52702374592800,
+          "inventory_quantity": 50,
+          "old_inventory_quantity": 50,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50679020912928",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12685838221600,
+          "product_id": 10044684894496,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50590347821344,
+          "alt": "The top and bottom view of a snowboard. The top has view is turquoise and black with graphics of\n        trees. The bottom view is turquoise with the word hydrogen written in cursive.",
+          "position": 1,
+          "product_id": 10044684894496,
+          "created_at": "2025-09-08T10:07:59-04:00",
+          "updated_at": "2025-09-08T10:08:00-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41550762475808",
+          "width": 1024,
+          "height": 1024,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main.jpg?v=1757340481",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50590347821344,
+        "alt": "The top and bottom view of a snowboard. The top has view is turquoise and black with graphics of\n        trees. The bottom view is turquoise with the word hydrogen written in cursive.",
+        "position": 1,
+        "product_id": 10044684894496,
+        "created_at": "2025-09-08T10:07:59-04:00",
+        "updated_at": "2025-09-08T10:08:00-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41550762475808",
+        "width": 1024,
+        "height": 1024,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/Main.jpg?v=1757340481",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112858400,
+      "title": "White Cotton Shirt",
+      "body_html": "<p>Plain white cotton long sleeved shirt with loose collar. Small buttons and front pocket.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:48-04:00",
+      "handle": "white-cotton-shirt",
+      "updated_at": "2025-09-09T13:22:51-04:00",
+      "published_at": "2025-09-09T13:22:48-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112858400",
+      "variants": [
+        {
+          "id": 50683679539488,
+          "product_id": 10046112858400,
+          "title": "Default Title",
+          "price": "30.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:48-04:00",
+          "updated_at": "2025-09-09T13:22:48-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084992800,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679539488",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558738208,
+          "product_id": 10046112858400,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604877381920,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112858400,
+          "created_at": "2025-09-09T13:22:48-04:00",
+          "updated_at": "2025-09-09T13:22:50-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264854304",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/smiling-woman-poses_925x_8fc85222-0898-40b9-b5a6-61ebc39cd00a.jpg?v=1757438570",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604877381920,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112858400,
+        "created_at": "2025-09-09T13:22:48-04:00",
+        "updated_at": "2025-09-09T13:22:50-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264854304",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/smiling-woman-poses_925x_8fc85222-0898-40b9-b5a6-61ebc39cd00a.jpg?v=1757438570",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112465184,
+      "title": "Yellow Wool Jumper",
+      "body_html": "<p>Knitted jumper in a soft wool blend with low dropped shoulders and wide sleeves and think cuffs. Perfect for keeping warm during Fall.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:34-04:00",
+      "handle": "yellow-wool-jumper",
+      "updated_at": "2025-09-09T13:22:37-04:00",
+      "published_at": "2025-09-09T13:22:34-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "women",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112465184",
+      "variants": [
+        {
+          "id": 50683679146272,
+          "product_id": 10046112465184,
+          "title": "Default Title",
+          "price": "80.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:34-04:00",
+          "updated_at": "2025-09-09T13:22:34-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084599584,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679146272",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558344992,
+          "product_id": 10046112465184,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604875743520,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112465184,
+          "created_at": "2025-09-09T13:22:34-04:00",
+          "updated_at": "2025-09-09T13:22:36-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559263314208",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/autumn-photographer-taking-picture_925x_fef9bddc-524c-43e7-b5b3-9ce5435d3dea.jpg?v=1757438556",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604875743520,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112465184,
+        "created_at": "2025-09-09T13:22:34-04:00",
+        "updated_at": "2025-09-09T13:22:36-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559263314208",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/autumn-photographer-taking-picture_925x_fef9bddc-524c-43e7-b5b3-9ce5435d3dea.jpg?v=1757438556",
+        "variant_ids": []
+      }
+    },
+    {
+      "id": 10046112727328,
+      "title": "Zipped Jacket",
+      "body_html": "<p>Dark navy and light blue men's zipped waterproof jacket with an outer zipped chestpocket for easy storeage.</p>",
+      "vendor": "partners-demo",
+      "product_type": "",
+      "created_at": "2025-09-09T13:22:43-04:00",
+      "handle": "zipped-jacket",
+      "updated_at": "2025-09-09T13:22:46-04:00",
+      "published_at": "2025-09-09T13:22:43-04:00",
+      "template_suffix": null,
+      "published_scope": "global",
+      "tags": "men",
+      "status": "active",
+      "admin_graphql_api_id": "gid://shopify/Product/10046112727328",
+      "variants": [
+        {
+          "id": 50683679408416,
+          "product_id": 10046112727328,
+          "title": "Default Title",
+          "price": "65.00",
+          "position": 1,
+          "inventory_policy": "deny",
+          "compare_at_price": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "created_at": "2025-09-09T13:22:44-04:00",
+          "updated_at": "2025-09-09T13:22:44-04:00",
+          "taxable": true,
+          "barcode": null,
+          "fulfillment_service": "manual",
+          "grams": 0,
+          "inventory_management": null,
+          "requires_shipping": true,
+          "sku": null,
+          "weight": 0,
+          "weight_unit": "kg",
+          "inventory_item_id": 52707084861728,
+          "inventory_quantity": 0,
+          "old_inventory_quantity": 0,
+          "admin_graphql_api_id": "gid://shopify/ProductVariant/50683679408416",
+          "image_id": null
+        }
+      ],
+      "options": [
+        {
+          "id": 12687558607136,
+          "product_id": 10046112727328,
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": 50604876890400,
+          "alt": null,
+          "position": 1,
+          "product_id": 10046112727328,
+          "created_at": "2025-09-09T13:22:44-04:00",
+          "updated_at": "2025-09-09T13:22:45-04:00",
+          "admin_graphql_api_id": "gid://shopify/MediaImage/41559264395552",
+          "width": 925,
+          "height": 617,
+          "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/menswear-blue-zip-up-jacket_925x_636cea5a-e712-42ff-8ff3-b7e811d020f5.jpg?v=1757438565",
+          "variant_ids": []
+        }
+      ],
+      "image": {
+        "id": 50604876890400,
+        "alt": null,
+        "position": 1,
+        "product_id": 10046112727328,
+        "created_at": "2025-09-09T13:22:44-04:00",
+        "updated_at": "2025-09-09T13:22:45-04:00",
+        "admin_graphql_api_id": "gid://shopify/MediaImage/41559264395552",
+        "width": 925,
+        "height": 617,
+        "src": "https://cdn.shopify.com/s/files/1/0965/9226/5504/files/menswear-blue-zip-up-jacket_925x_636cea5a-e712-42ff-8ff3-b7e811d020f5.jpg?v=1757438565",
+        "variant_ids": []
+      }
+    }
+  ]
+}
